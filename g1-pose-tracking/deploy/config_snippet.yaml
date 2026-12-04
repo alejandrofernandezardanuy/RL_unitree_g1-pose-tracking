@@ -1,0 +1,18 @@
+# Add these lines to deploy/robots/g1_23dof/config/config.yaml of unitree_rl_mjlab (g1_ctrl).
+# Copy the policy/ folder of this repo to:
+#   deploy/robots/g1_23dof/config/policy/pose_tracking/g1_pose_tracking/
+# Pick any free key (here: w) and a free FSM id (here: 225).
+
+# 1) Key binding (in the key/joystick mapping section, next to the other policies)
+  g1_pose_tracking: key_w.on_pressed
+
+# 2) FSM state (under FSM: -> _: , next to the other states)
+    g1_pose_tracking:
+      id: 225
+      type: PoseTracking
+
+# 3) State config (at the end of the FSM section)
+  g1_pose_tracking:
+    transitions: *all_transitions
+    policy_dir: config/policy/pose_tracking/g1_pose_tracking
+    goal_pose_topic: rt/goal_pose   # Pose2D goal in the robot frame, published by ros2_node/goal_pose_node.py
