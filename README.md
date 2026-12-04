@@ -1,11 +1,16 @@
+
+
+
+
 # G1 Pose Tracking — walk to a visual goal and stand still
 
 Reinforcement-learning policy that makes a **Unitree G1 (23 DoF)** humanoid walk to a goal given by an **ArUco marker** and **stop and stand still** in front of it. Trained in simulation with [mjlab](https://github.com/mujocolab/mjlab) + RSL-RL (PPO) and deployed **zero-shot on the real robot**.
 
 
 
-https://github.com/user-attachments/assets/984eafab-43f1-42ee-960b-7b71b8daf71f
-
+| Real robot | Simulation (MuJoCo) |
+|:---:|:---:|
+| <video src="https://github.com/user-attachments/assets/984eafab-43f1-42ee-960b-7b71b8daf71f" controls width="400"></video> | <video src="https://github.com/user-attachments/assets/d3a80050-b2a9-43f2-ba14-05b974cf6d7e" controls width="400"></video> |
 
 
 ---
