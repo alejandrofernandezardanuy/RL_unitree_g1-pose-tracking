@@ -2,7 +2,11 @@
 
 Reinforcement-learning policy that makes a **Unitree G1 (23 DoF)** humanoid walk to a goal given by an **ArUco marker** and **stop and stand still** in front of it. Trained in simulation with [mjlab](https://github.com/mujocolab/mjlab) + RSL-RL (PPO) and deployed **zero-shot on the real robot**.
 
-<!-- VIDEO -->
+
+
+https://github.com/user-attachments/assets/984eafab-43f1-42ee-960b-7b71b8daf71f
+
+
 
 ---
 
